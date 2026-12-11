@@ -79,6 +79,8 @@ def normalize_retailer_data(df: pd.DataFrame, retailer: str) -> pd.DataFrame:
         if default_col not in df.columns:
             df[default_col] = ""
 
+    df["retailer"] = retailer
+
     return df
 
 
